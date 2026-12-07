@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:47:15Z",
+ "generated": "2026-12-07T06:35:03Z",
  "latest": {
   "boe-autonomico|spain/la-rioja/acts": {
    "attempt": 1,
@@ -26,14 +26,14 @@
     "repo": 139,
     "source_in_scope": 140
    },
-   "check_id": "es-boe-autonomico-20261206T064338Z",
+   "check_id": "es-boe-autonomico-20261207T063102Z",
    "commits": null,
    "corpus": "spain/la-rioja/acts",
    "error": null,
-   "finished": "2026-12-06T06:44:06Z",
+   "finished": "2026-12-07T06:31:39Z",
    "flags": [],
    "gap": 1,
-   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 05:42 UTC for the 20 Spanish corpora (check es-boe-estatal-20261206T054221Z); this repository's data run to 2026-10-30; 1 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 05:30 UTC for the 20 Spanish corpora (check es-boe-estatal-20261207T053004Z); this repository's data run to 2026-10-30; 1 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "no-change",
    "published": {
     "added": [],
@@ -50,7 +50,7 @@
    },
    "snapshot": "2026-12-05T06:15:30Z",
    "source": "boe-autonomico",
-   "started": "2026-12-06T06:43:38Z",
+   "started": "2026-12-07T06:31:02Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,

@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for La Rioja only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-21 06:19 UTC, BOE consolidated legislation, autonomous communities (open data): 21 addresses read; 0 added, 0 changed, 0 removed; no change; 1 not published, 0 of them with no reason. Flags: `audit-disagrees`.
+**Last check:** 2026-12-22 06:21 UTC, BOE consolidated legislation, autonomous communities (open data): 21 addresses read; 0 added, 0 changed, 0 removed; no change; 1 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BOE consolidated legislation, autonomous communities (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | daily | 2026-12-21 06:19 UTC | no change | watched |
+| [BOE consolidated legislation, autonomous communities (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | daily | 2026-12-22 06:21 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-22 06:20](checks/2026-12.md#es-boe-autonomico-20261222t062040z) | boe-autonomico | 21 | 0 | 0 | 0 | 1 (0) | no change | — |
 | [2026-12-21 06:19](checks/2026-12.md#es-boe-autonomico-20261221t061925z) | boe-autonomico | 21 | 0 | 0 | 0 | 1 (0) | no change `audit-disagrees` | — |
 | [2026-12-20 06:16](checks/2026-12.md#es-boe-autonomico-20261220t061638z) | boe-autonomico | 21 | 0 | 0 | 0 | 1 (0) | no change | — |
 | [2026-12-19 06:23](checks/2026-12.md#es-boe-autonomico-20261219t062327z) | boe-autonomico | 21 | 0 | 0 | 0 | 1 (0) | no change | — |

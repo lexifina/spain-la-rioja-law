@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T06:14:21Z",
+ "generated": "2026-12-31T06:57:02Z",
  "latest": {
   "boe-autonomico|spain/la-rioja/acts": {
    "attempt": 1,
@@ -26,21 +26,21 @@
     "repo": 139,
     "source_in_scope": 140
    },
-   "check_id": "es-boe-autonomico-20261229T061228Z",
+   "check_id": "es-boe-autonomico-20261231T065458Z",
    "commits": null,
    "corpus": "spain/la-rioja/acts",
    "error": null,
-   "finished": "2026-12-29T06:12:35Z",
+   "finished": "2026-12-31T06:55:05Z",
    "flags": [],
    "gap": 1,
-   "note": "the BOE's list of 12520 consolidated norms (8890 Estatal, 3630 Autonómico) was read once at 05:19 UTC for the 20 Spanish corpora (check es-boe-estatal-20261229T051859Z); this repository's data run to 2026-10-30; 1 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12524 consolidated norms (8892 Estatal, 3632 Autonómico) was read once at 05:15 UTC for the 20 Spanish corpora (check es-boe-estatal-20261231T051544Z); this repository's data run to 2026-10-30; 1 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 15,
+   "requests": 14,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -48,9 +48,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-28T14:59:06Z",
+   "snapshot": "2026-12-30T12:46:31Z",
    "source": "boe-autonomico",
-   "started": "2026-12-29T06:12:28Z",
+   "started": "2026-12-31T06:54:58Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
